@@ -1,9 +1,10 @@
+import { useState, useEffect } from 'react';
 import './App.css';
 import { getData, storeData } from './helper/LocalStorage';
 // import { storageData } from './helper/LocalStorage';
-import { useState, useEffect } from 'react';
 import { v4 as uuidv4 } from 'uuid';
 import ImcForm from './form/ImcForm.js';
+import Bar from './components/Bar.js';
 
 
 /*
@@ -47,6 +48,10 @@ function App() {
     // Extrair datas e valores do IMC para o gráfico
     const date = records.map((item) => item.date);
     const imc = records.map((item) => item.imc);
+
+
+    //
+    setChartData({date, imc});
 
   }, [records]);
 
@@ -117,6 +122,11 @@ function App() {
         <ImcForm change={handleChange} />
 
         {/* Gráfico */}
+        <Bar
+          labelData={chartData.date}
+          imcData={chartData.imc}
+        />
+
       </div>
 
       <div>

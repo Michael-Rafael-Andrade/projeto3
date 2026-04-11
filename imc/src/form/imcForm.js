@@ -1,5 +1,5 @@
 import { useState } from 'react';
-import PropTypes, {func} from "prop-types";
+import PropTypes from "prop-types";
 
 // Valores iniciais do Formulário
 const INITIAL_VALUES = {
