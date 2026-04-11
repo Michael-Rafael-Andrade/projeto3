@@ -45,7 +45,7 @@ function ImcForm({ change }) {
     return (
         <>
             {/* Container com os campos do formulário */}
-            <div>
+            <div className="form-row">
                 {/* Peso */}
                 <div>
                     <label>Peso (kg)</label>
@@ -79,10 +79,10 @@ function ImcForm({ change }) {
             </div>
 
             {/* Botão de calculo do IMC */}
-            <div>
+            <div className="center">
                 <button
                     id="imc-btn"
-                    className=""
+                    className="calculate-btn"
                     type="button"
                     onClick={handleSubmit}
                     disabled = {!formData.weight || !formData.height}
