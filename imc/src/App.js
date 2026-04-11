@@ -3,6 +3,7 @@ import { getData, storeData } from './helper/LocalStorage';
 // import { storageData } from './helper/LocalStorage';
 import { useState, useEffect } from 'react';
 import { v4 as uuidv4 } from 'uuid';
+import ImcForm from './form/ImcForm.js';
 
 
 /*
@@ -113,6 +114,8 @@ function App() {
 
       <div>
         {/* Formulário */}
+        <ImcForm change={handleChange} />
+
         {/* Gráfico */}
       </div>
 

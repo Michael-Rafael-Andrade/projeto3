@@ -1,4 +1,5 @@
 import { useState } from 'react';
+import PropTypes, {func} from "prop-types";
 
 // Valores iniciais do Formulário
 const INITIAL_VALUES = {
@@ -10,7 +11,7 @@ const INITIAL_VALUES = {
 
 
 // Componente responsável por capturar os dados para o calculo do IMC
-function imcForm({ change }) {
+function ImcForm({ change }) {
 
     // Estado do formulário
     const [formData, setFormData] = useState(INITIAL_VALUES);
@@ -97,8 +98,8 @@ function imcForm({ change }) {
 
 // Validação das propriedades recebidas
 // Garantir que a função change seja fornecida
-imcForm.propTypes = {
+ImcForm.propTypes = {
     change : PropTypes.func.isRequired
 };
 
-export default imcForm;
+export default ImcForm;
