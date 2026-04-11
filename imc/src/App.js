@@ -51,7 +51,7 @@ function App() {
 
 
   // Calcula IMC e adiciona um novo registro
-  function handleChange(values){
+  function handleChange(values) {
 
     const heightInMeters = values.height / 100;
 
@@ -68,7 +68,7 @@ function App() {
     let updateRecords = [...records, newRecord];
 
     // Mantem apenas os últimos 7 registros
-    if(updateRecords.length > 7){
+    if (updateRecords.length > 7) {
       updateRecords = updateRecords.slice(1);
     }
 
@@ -79,7 +79,7 @@ function App() {
 
 
   // Remover um registro
-  function handleDelete(id){
+  function handleDelete(id) {
 
     // Salvar o estado anterior 
     storeData("lastState", records);
@@ -92,22 +92,56 @@ function App() {
 
     setRecords(updateRecords);
 
-    
+
 
   }
 
   // Restaurar o último estado salvo - (DESFAZER)
-  function handleUndo(){
+  function handleUndo() {
     setRecords(getData("lastState") || []);
   }
 
 
   return (
     <div className="App">
-      <header className="App-header">
 
-      </header>
+      {/* Título da aplicação */}
+      <div>
+        <h1>Tracker IMC</h1>
+
+      </div>
+
+      <div>
+        {/* Formulário */}
+        {/* Gráfico */}
+      </div>
+
+      <div>
+        {/* Título */}
+        <div>
+          <h4>Últimos 7 registros</h4>
+        </div>
+
+        <div>
+          {/* Lista de registros */}
+
+        </div>
+
+      </div>
+
+      {/* Botão de desfazer */}
+      <div>
+        {getData("lastState" !== null && (
+          <div>
+            <button className='' onClick={handleUndo}>
+              Voltar
+            </button>
+          </div>
+        ))}
+      </div>
+
     </div>
+
   );
 }
 
