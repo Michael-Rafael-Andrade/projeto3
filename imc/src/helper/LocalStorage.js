@@ -43,7 +43,7 @@ export function getData(key){
 /*
     Armazena dados do local storage
 */
-export function storageData(key, item){
+export function storeData(key, item){
 
     if(!isStorageAvailable())
         return null;

@@ -1,5 +1,5 @@
 import './App.css';
-import { getData, storageData } from './helper/LocalStorage';
+import { getData, storeData } from './helper/LocalStorage';
 // import { storageData } from './helper/LocalStorage';
 import { useState, useEffect } from 'react';
 import { v4 as uuidv4 } from 'uuid';
@@ -41,7 +41,7 @@ function App() {
     console.log("State:", records);
 
     // Salvar no local storage
-    storageData("data", records);
+    storeData("data", records);
 
     // Extrair datas e valores do IMC para o gráfico
     const date = records.map((item) => item.date);
