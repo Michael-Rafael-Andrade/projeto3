@@ -16,7 +16,7 @@ function Info({weight, height, id, date, imc, deleteCard}){
             {/* Card info  */}
             <div className="card-content">
 
-                <span className="">
+                <span className="card-title">
                     IMC: {imc}
                 </span>
 

@@ -12,12 +12,12 @@
   --text-light: #FFFFFF;
 
   --radius-lg: 44px;
-  --radius-mf: 12px;
+  --radius-md: 12px;
 
 }
 
 /* Body */
-body{
+body {
   background: var(--bg-primary);
   font-family: Arial, Helvetica, sans-serif;
   color: var(--text-light);
@@ -26,12 +26,14 @@ body{
 
 
 /* Titles */
-h1, h2, h3{
+h1,
+h2,
+h3 {
   text-align: center;
 }
 
 /* Center */
-.center{
+.center {
   display: flex;
   justify-content: center;
   margin-top: 20px;
@@ -39,14 +41,15 @@ h1, h2, h3{
 
 
 /* Forms */
-.form-row{
+.form-row {
   display: flex;
   justify-content: center;
-  gap: 30px; /* GAP = ? */
+  gap: 30px;
+  /* GAP = ? */
 }
 
 /* Inputs */
-input{
+input {
   background: white;
   border-radius: var(--radius-lg);
   width: 90%;
@@ -57,12 +60,12 @@ input{
   transition: box-shadow 0.2s ease;
 }
 
-input:focus{
+input:focus {
   box-shadow: 0 0 0 2px rgba(63, 81, 181, 0.5);
 }
 
 /* Label */
-label{
+label {
   display: block;
   font-size: 1rem;
   margin-bottom: 6px;
@@ -71,7 +74,7 @@ label{
 }
 
 /* Button */
-.calculate-btn{
+.calculate-btn {
   background: var(--color-primary);
   padding: 14px 50px;
   color: var(--text-light);
@@ -86,20 +89,70 @@ label{
   transition: transform 0.2s ease, box-shadow 0.2s ease, background 0.2s ease;
 }
 
-.calculate-btn:hover{
+.calculate-btn:hover {
   background: white;
   color: var(--color-primary-hover);
   transform: translateY(-3px);
   box-shadow: 0 12px 25px rgba(0, 0, 0, 0.25s);
 }
 
-.calculate-btn:active{
+.calculate-btn:active {
   transform: translateY(0);
 }
 
-.calculate-btn:disabled{
+.calculate-btn:disabled {
   background: #cccccc;
   color: #666666;
   cursor: not-allowed;
   box-shadow: none;
+}
+
+/* Data Container */
+.data-container {
+  background: var(--bg-container);
+  border-radius: var(--radius-md);
+  margin-top: 40px;
+  padding: 40px 20px;
+}
+
+/* Estilização Cards */
+.card {
+  background: var(--bg-card);
+  color: white;
+  border-radius: var(--radius-md);
+  padding: 20px;
+  position: relative;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.25s);
+  margin-bottom: 10px;
+}
+
+.card-title {
+  font-weight: 600;
+  text-align: center;
+  margin-bottom: 15px;
+}
+
+.card-data {
+  display: flex;
+  justify-content: space-between;
+  gap: 10px;
+}
+
+/* delete button */
+.delete-btn {
+  background: var(--color-danger);
+  color: white;
+  border: none;
+  border-radius: 50%;
+  font-weight: bold;
+  padding: 6px 10px;
+  cursor: pointer;
+  position: absolute;
+  top: -6px;
+  right: -8px;
+  transition: transform 0.15s ease;
+}
+
+.delete-btn:hover{
+  transform: scale(1.1);
 }
